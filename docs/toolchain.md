@@ -9,16 +9,16 @@ This document records the verified implementation/tooling baseline selected by i
 - TypeScript: `6.0.2`
 - `@drupal/playwright`: `1.2.0`
 - `@playwright/test`: `1.63.0`
-- ESLint: `10.10.0`
-- typescript-eslint: `8.70.0`
+- ESLint: `10.15.0`
+- typescript-eslint: `8.73.0`
 - Prettier: `3.9.6`
 - Drupal proof target: `11.4.6`
 
-`package-lock.json` is committed and CI installs with `npm ci`.
+`package-lock.json` is committed and CI installs with `npm ci`. The ESLint and typescript-eslint pins were updated together in December 2026 so the locked graph can select security-fixed minimatch, brace-expansion, and cross-spawn releases. The TypeScript, Node.js, and npm pins are unchanged.
 
 ## TypeScript 7 disposition
 
-TypeScript `7.0.2` was evaluated during bootstrap. The current `typescript-eslint@8.70.0` peer contract supports TypeScript `>=4.8.4 <6.1.0`, so TestGen pins TypeScript `6.0.2` for v0.1 rather than running the normal TypeScript lint stack outside its supported range.
+TypeScript `7.0.2` was evaluated during bootstrap. The current `typescript-eslint@8.73.0` peer contract supports TypeScript `>=4.8.4 <6.1.0`, so TestGen pins TypeScript `6.0.2` for v0.1 rather than running the normal TypeScript lint stack outside its supported range.
 
 ## Drupal Playwright package verification
 
