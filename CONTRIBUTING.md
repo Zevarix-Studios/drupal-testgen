@@ -10,6 +10,7 @@ Before proposing a substantial change, read:
 
 - `docs/architecture.md`
 - `docs/mvp.md`
+- `docs/roadmap.md`
 
 For a new major discovery provider, renderer, fixture backend, or supported Drupal domain, open an issue first so the ownership and scope boundary can be agreed before implementation.
 
@@ -22,6 +23,9 @@ For a new major discovery provider, renderer, fixture backend, or supported Drup
 - Add or update tests for behavioral changes.
 - Update architecture or MVP documentation when a change alters a durable project decision.
 - Do not commit secrets, credentials, exported sensitive configuration, generated browser artifacts, or local environment files.
+- Keep public examples and proof fixtures synthetic or appropriately licensed public upstream material. Never include third-party site code, private configuration, content or assets.
+- Qualify upstream API/dependency reuse at exact versions and document provenance, determinism, compatibility and side effects before adding a backend. Do not claim supported behavior from generated source alone.
+- Keep fixture materialization and test execution on explicitly selected disposable targets; never execute arbitrary sample generators or external integrations during inspection.
 
 ## Pull requests
 
