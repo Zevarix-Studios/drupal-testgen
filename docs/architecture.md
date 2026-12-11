@@ -188,6 +188,8 @@ Where supported by the normalized model and coverage planner, change analysis sh
 
 See issue #6.
 
+See the [post-v0.1 roadmap](roadmap.md) for additional field/widget adapters, representative placement coverage, PHPUnit rendering and PHPStan integration. The [fixture-reuse design](superpowers/specs/2026-12-11-fixture-reuse-and-multi-framework-design.md) records the reuse-first approach, source evidence and materialization boundary. These are planned extensions of the same model, not separate discovery paths or new v0.1 requirements.
+
 These planned consumers strengthen the architectural requirement that the normalized model remain framework-neutral, deterministic, provenance-aware, and independent of any single output format.
 
 ## Generated-source ownership
@@ -202,4 +204,4 @@ AST merging is outside v0.1.
 
 Inspection, explanation, generation, and diff operations are read-only against Drupal.
 
-Generated CRUD tests may mutate whichever test environment the developer later chooses to run them against, but TestGen never assumes a local environment is disposable and never owns database isolation.
+Generated CRUD tests and qualified fixture materialization may write only in an explicitly selected disposable test environment. TestGen never assumes a local environment is disposable and never owns database isolation. Structural runtime inspection must not invoke sample generation, arbitrary integration plugins or unqualified rendering. Unknown side effects stay outside automated discovery; disable, mock or omit external integrations during tests.

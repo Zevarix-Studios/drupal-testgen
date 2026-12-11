@@ -56,7 +56,7 @@ A required unsupported or runtime-dependent field must produce an explicit non-r
 
 ## Fixture strategy
 
-Fixtures are small, local, seeded, and deterministic.
+Fixtures are small, local, seeded, and deterministic. Reuse research is tracked in [#31](https://github.com/Zevarix-Studios/drupal-testgen/issues/31). Keep v0.1 scalar fixture decisions model-derived; no mandatory generator module, arbitrary sample execution or new runtime dependency. The expanded fixture and renderer work is explicitly post-MVP.
 
 TestGen only claims structural validity according to discovered facts. It does not claim that generated values satisfy arbitrary runtime business validation that could not be established from evidence.
 
@@ -162,4 +162,4 @@ The MVP does not include:
 - AI/self-healing generation;
 - AST merging.
 
-These may be evaluated after the generic structural pipeline is proven.
+These may be evaluated after the generic structural pipeline is proven. See the [roadmap](roadmap.md). Do not expand the v0.1 acceptance matrix to include post-MVP adapters or renderers.

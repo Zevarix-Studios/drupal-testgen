@@ -4,7 +4,7 @@ TestGen is an open-source Drupal-aware test discovery and generation tool.
 
 It reconstructs effective Drupal structure from exported configuration, installed extensions and bounded source-influence analysis, with optional read-only runtime reconciliation. TestGen turns that evidence into a provenance-aware normalized model and coverage plan, then generates developer-owned browser-test scaffolding.
 
-The initial renderer target is `@drupal/playwright`.
+The initial renderer target is `@drupal/playwright`. The long-term goal is a deterministic, local, AI-independent toolkit with additional fixture strategies, PHPUnit test generation and PHPStan integration. These are planned capabilities, not current support.
 
 ## Status
 
@@ -35,7 +35,7 @@ Renderer
 Playwright
 ```
 
-See [Architecture](docs/architecture.md) and [MVP scope](docs/mvp.md).
+See [Architecture](docs/architecture.md), [MVP scope](docs/mvp.md) and the [roadmap](docs/roadmap.md).
 
 ## Principles
 
@@ -45,6 +45,8 @@ See [Architecture](docs/architecture.md) and [MVP scope](docs/mvp.md).
 - Keep Drupal discovery and coverage planning separate from the browser-test renderer.
 - Keep inspection and generation read-only against the target Drupal site.
 - Generate deterministic developer-owned source and protect developer edits during regeneration.
+- Prefer qualified Drupal APIs and established test frameworks over duplicating their behavior. Keep fixture materialization and test execution separate from inspection/generation.
+- Report structural coverage, generated scenarios and verified execution results separately. Public proof fixtures are synthetic.
 
 ## License
 
