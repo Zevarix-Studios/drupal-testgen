@@ -145,7 +145,7 @@ The MVP is accepted when it demonstrates all of the following:
 
 The MVP does not include:
 
-- a mandatory Drupal module;
+- a mandatory Drupal module for the v0.1 product (qualified Drupal-side support may be appropriate after v0.1; synthetic proof modules are allowed in the harness);
 - an environment-specific wrapper;
 - a browser runner;
 - database isolation;
