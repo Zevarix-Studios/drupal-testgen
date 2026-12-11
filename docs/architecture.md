@@ -192,6 +192,10 @@ See the [post-v0.1 roadmap](roadmap.md) for additional field/widget adapters, re
 
 These planned consumers strengthen the architectural requirement that the normalized model remain framework-neutral, deterministic, provenance-aware, and independent of any single output format.
 
+## Drupal-side assistance (post-MVP option)
+
+An external CLI is not a prohibition on Drupal modules. The project may reuse qualified contrib modules or ship a narrowly scoped companion using Drupal services and bounded Drush commands when native execution is the better implementation. A specific runtime-assisted capability may explicitly require such a module. The normalized model and coverage planner remain the canonical shared contracts. Research and deployment tradeoffs are tracked in #31 and the [fixture-reuse design](superpowers/specs/2026-12-11-fixture-reuse-and-multi-framework-design.md). No mandatory module is added to v0.1. Installation/enablement is developer-controlled provisioning, never part of read-only discovery or generation.
+
 ## Generated-source ownership
 
 Generated source becomes developer-owned source.

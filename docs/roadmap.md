@@ -21,6 +21,10 @@ The [v0.1 plan (#7)](https://github.com/Zevarix-Studios/drupal-testgen/issues/7)
 
 Existing normalized-model consumers retain their dependency order after #19: [#2 — diagram](https://github.com/Zevarix-Studios/drupal-testgen/issues/2) and [#5 — inventory](https://github.com/Zevarix-Studios/drupal-testgen/issues/5), then [#4 — stable manifest](https://github.com/Zevarix-Studios/drupal-testgen/issues/4), then [#6 — semantic change impact](https://github.com/Zevarix-Studios/drupal-testgen/issues/6). Coordinate future model extensions with #4 without requiring all future domains before stabilizing the initial schema.
 
+## Drupal-side implementation options
+
+Research under #31 explicitly evaluates direct Drupal/Drush APIs, existing contrib modules and a minimal TestGen-owned companion module. Modules may be required for a justified runtime-assisted feature; static discovery must not silently install or enable one. If the research selects a shared module contract, plan it as a bounded prerequisite before #32 or other consumers depend on it. The v0.1 no-mandatory-module boundary remains unchanged.
+
 ## Later intake
 
 Views, Webform, Smart Date, Search API, Commerce and other domain adapters are candidates, not promised support or active implementation work. Prioritize real generic use cases and prove each against synthetic Drupal fixtures with known expected behavior. Do not broaden the core generator to accommodate speculative integrations.
