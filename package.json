@@ -20,11 +20,11 @@
   "devDependencies": {
     "@drupal/playwright": "1.2.0",
     "@eslint/js": "10.0.1",
-    "@playwright/test": "1.63.0",
+    "@playwright/test": "1.66.1",
     "@types/node": "24.13.4",
-    "eslint": "10.15.0",
-    "prettier": "3.9.6",
+    "eslint": "10.17.0",
+    "prettier": "3.10.3",
     "typescript": "6.0.2",
-    "typescript-eslint": "8.73.0"
+    "typescript-eslint": "8.78.0"
   }
 }
